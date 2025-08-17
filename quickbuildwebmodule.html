@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Recipe Card with Animations</title>
+
+  <link rel="stylesheet" href="quickbuildwebmodule.css">
+</head>
+
+
+<body>
+  <h1>Chocolate Cake</h1>
+  <img class="chocolate-cake-picture" src="images/Chocolate_Cake_05.webp" alt="">
+
+  <h3 class="Ingredients">Ingredients :-</h3>
+  <button class="toggleIngredients">Show Ingredients</button>
+
+  <ul class="ingredients-list">
+    <li>2 cups all-purpose flour</li>
+    <li>2 cups granulated sugar</li>
+    <li>3/4 cup unsweetened cocoa powder</li>
+    <li>2 teaspoons baking soda</li>
+    <li>1 teaspoon baking powder</li>
+    <li>1 teaspoon salt</li>
+    <li>1 cup buttermilk</li>
+    <li>1/2 cup vegetable oil</li>
+    <li>2 large eggs</li>
+    <li>2 teaspoons vanilla extract</li>
+    <li>1 cup hot water</li>
+  </ul>
+
+  <h3>Instructions :-</h3>
+
+  <button class="toggleSteps">Show Steps</button>
+  <ol class="steps-list collapsible">
+
+    <li>Preheat oven to 350°F (175°C). Grease and flour two 9-inch round cake pans.</li>
+    <li>In a large bowl, whisk together the flour, sugar, cocoa powder, baking soda, baking powder, and salt.</li>
+    <li>In a separate bowl, mix the buttermilk, oil, eggs, and vanilla extract.</li>
+    <li>Add the wet ingredients to the dry ingredients and mix until well combined.</li>
+    <li>Stir in the hot water last. The batter will be very thin.</li>
+    <li>Pour the batter evenly into the prepared pans.</li>
+    <li>Bake for 30-35 minutes, or until a wooden toothpick inserted into the center comes out clean.</li>
+    <li>Let the cakes cool in the pans for 10 minutes before inverting them onto a wire rack to cool completely.</li>
+    <li>Once cooled, frost with your favorite chocolate frosting.</li>
+
+  </ol>
+
+  <div class="progress-container">
+    <div class="progress-bar"></div>
+  </div>
+
+  <button class="startCooking" type="button">Start Cooking</button>
+  <button class="nextStep" type="button" disabled>Next Step</button>
+
+  <p><span style="font-weight: bold;">Preparation Time:</span> 30 minutes</p>
+  <p><span style="font-weight: bold;">Serving Size:</span> 12-16 servings</p>
+
+  <script src="quickbuildwebmodule.js"></script>
+
+</body>
+
+
+</html>

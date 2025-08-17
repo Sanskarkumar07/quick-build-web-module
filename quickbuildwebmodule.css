@@ -1,0 +1,127 @@
+/* Basic font for all elements */
+* {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  background-color: rgb(255 243 224); /* light warm background */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Recipe title */
+h1 {
+  color: rgb(211 84 0);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Cake image styling */
+.chocolate-cake-picture {
+  height: 250px;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  max-width: 100%;
+}
+
+/* Headings for ingredients and steps */
+.Ingredients, h3 {
+  cursor: pointer;
+  color: rgb(230 126 34);
+  margin-bottom: 10px;
+}
+
+/* Button styling */
+button {
+  background-color: rgb(247 168 0);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin: 5px 0;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: rgb(255 204 51);
+  transform: scale(1.05);
+}
+
+/* Ingredients and steps list styling */
+.ingredients-list, .steps-list {
+  display: none; /* start hidden */
+  background-color: rgb(255 248 220);
+  padding: 15px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 15px;
+}
+
+/* Highlight active step */
+.steps-list li.active {
+  background-color: rgb(255 235 153);
+  transition: background-color 0.3s;
+  padding: 5px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+/* Progress bar container */
+.progress-container {
+  width: 100%;
+  max-width: 500px;
+  background-color: rgb(221 221 221);
+  height: 20px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+/* Progress bar fill */
+.progress-bar {
+  height: 100%;
+  width: 0%; /* start empty */
+  background-color: rgb(76 175 80); /* green bar */
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+/* Preparation and serving info */
+p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+/* Responsive design for mobile */
+@media screen and (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .chocolate-cake-picture {
+    height: 180px;
+  }
+
+  button {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .ingredients-list, .steps-list, .progress-container {
+    width: 100%;
+    font-size: 14px;
+  }
+}
